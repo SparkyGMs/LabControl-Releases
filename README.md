@@ -4,7 +4,7 @@ System zarządzania pracownią komputerową w sieci lokalnej (LAN) dla szkół.
 
 ## 📥 Pobieranie
 
-👉 **[Pobierz najnowszą wersję instalatora (Windows 10/11 x64)]([(https://github.com/SparkyGMs/LabControl-Releases/releases/download/1.0.1/LabControl_Setup_1.0.0.exe)])**
+👉 **[Pobierz instalator LabControl (Windows 10/11 x64)](https://github.com/SparkyGMs/LabControl-Releases/releases/latest/download/LabControl_Setup.exe)**
 
 *(W sekcji **Assets** na stronie wydania pobierz plik `LabControl_Setup_...exe`)*
 
